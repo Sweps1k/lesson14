@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Гаррі Поттер — Макет</title>
+    <!-- Підключення шрифту для тексту та іконок -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Шапка (Header) -->
+    <header class="header">
+        <div class="container header__container">
+            <div class="logo">
+                <span class="logo__text">Гаррі Поттер</span>
+            </div>
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li><a href="#" class="nav__link active">Головна</a></li>
+                    <li><a href="#" class="nav__link">Про нас</a></li>
+                    <li><a href="#" class="nav__link">Контакти</a></li>
+                </ul>
+            </nav>
+            <div class="header__actions">
+                <button class="btn-login">Увійти</button>
+                <div class="lang-switch">
+                    <span>ENG</span>
+                    <label class="switch">
+                        <input type="checkbox" checked>
+                        <span class="slider"></span>
+                    </label>
+                    <span>UA</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Головний екран (Hero Section) -->
+    <section class="hero">
+        <div class="container hero__container">
+            <div class="hero__content">
+                <blockquote class="quote">
+                    <p class="quote__text">
+                        Треба бути дуже хоробрим, щоб чинити опір ворогам, але потрібна не менша хоробрість, щоб чинити опір друзям.
+                    </p>
+                    <cite class="quote__author">Албус Дамблдор</cite>
+                </blockquote>
+                <button class="btn-join">Приєднатися</button>
+            </div>
+            
+            <!-- Соцмережі строго праворуч внизу блоку -->
+            <div class="hero__socials">
+                <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секція з цитатою Джині Візлі -->
+    <section class="quote-section">
+        <div class="container quote-section__container">
+            <h2 class="section-quote">
+                “НЕ ІСНУЄ НІЧОГО НЕМОЖЛИВОГО,<br>ЯКЩО МАЄШ КРИХТУ ЗУХВАЛЬСТВА.”
+            </h2>
+            <p class="section-quote__author">Джині Візлі</p>
+            <div class="hp-badge">
+                <!-- Заміни на реальний логотип за наявності -->
+                <div class="hp-badge__logo">HP</div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
